@@ -1,0 +1,13 @@
+# Journey Documentation
+
+## Getting Started
+Create an MVC web project (or open your current project).
+Download the Intellitect.Journey NuGet package
+Download the Intellitect.Jounrey.Jumpstart. NuGet package.
+The Jumpstart package will give you an example controller and some views so you can check out what Journey can do.
+You can find the page by navigating to ~/journey.
+
+## Overview
+
+
+Journey gives your a framework for building Azure like web apps.
