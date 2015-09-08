@@ -1,7 +1,7 @@
 # Journey Documentation
 Journey is a framework for building Azure like web apps.
 
-## Getting Started
+## Getting Started with the Jump Start
   1. Create an MVC web project (or open your current project).
   2. Download the Intellitect.Journey NuGet package. 
   3. Download the Intellitect.Jounrey.Jumpstart NuGet package.
