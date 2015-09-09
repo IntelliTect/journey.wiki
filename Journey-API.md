@@ -5,5 +5,37 @@ The Journey API provides programmatic access to the under laying features of the
 The primary JavaScript object of the framework is **journey**. This object is instantiated when you load the intellitect.journey.js JavaScript file.
 
 ## The API
-The API has 
+The API has several classes and several methods to manage the pages within the Journey Framework. Most of these are used internally. Below are the methods that would be of use to developers wishing to get a bit more from the Journey.
 
+# Utilities
+`journey.refresh()`: Refreshes the entire app.
+
+`journey.refreshPage(pageId)`: Refreshes the specified page based on the data-journey-script tag.
+
+`journey.closeCurrentPage()`: Closes the current page, the one farthest to the right.
+
+`journey.setHeights`: Adjusts heights of pages to fit in the SPA. Use this only if you modify the page sizing manually. This should be done automatically in most cases.
+
+`journey.showBusy`: Shows a busy indicator to the right of the rightmost page.
+
+`journey.hideBusy`: Hides the above busy indicator
+
+`journey.showBusyOverlay`: Shows a busy indicator that overlays the entire screen and doesn't allow for user input. This sets a timer that provides the user with a way to refresh the page after `journey.busyOverlayFailureTimeoutInSeconds` seconds. If this time passes, the user will be prompted to refresh now or wait. After `journey.busyOverlayFailurePromptTimeoutInSeconds` seconds the page will automatically refresh.
+
+`journey.hideBusyOverlay`: Hides the above overlay.
+
+# Setup and Configuration
+`journey.popoutSetup(popupId, callback)`: Adds a callback for when the user clicks on a popup or popover menu item.
+
+`journey.register(pageId, registrationCallbackObject)`: Adds a callback for when the page opens, closes, and refreshes. The object should have the following form:
+
+    {
+        load: function() {},
+        refresh: function() {},
+        unload: function() {},
+    }
+
+
+
+
+ 
