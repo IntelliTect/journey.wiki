@@ -14,4 +14,4 @@ The Journey Framework depends on
 2. jQuery ScrollTo 2.1.0 for animated scrolling by flesler at https://github.com/flesler/jquery.scrollTo. This is pulled from a CDN via the layout page.
 
 
-# Click for a [JumpStart](https://github.com/IntelliTect/journey/wiki/1.-Jump-Start)
+### Click for a [JumpStart](https://github.com/IntelliTect/journey/wiki/1.-Jump-Start)
