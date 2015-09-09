@@ -2,7 +2,7 @@
 The Journey API provides programmatic access to the under laying features of the framework.
 
 # Instantiating
-The primary JavaScript object of the framework is **journey**. This object is instantiated when you load the intellitect.journey.js JavaScript file.
+The primary JavaScript object of the framework is `journey`. This object is instantiated when you load the intellitect.journey.js JavaScript file.
 
 ## The API
 The API has several classes and several methods to manage the pages within the Journey Framework. Most of these are used internally. Below are the methods that would be of use to developers wishing to get a bit more from the Journey.
