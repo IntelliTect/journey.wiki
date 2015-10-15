@@ -16,6 +16,11 @@ The API has several classes and several methods to manage the pages within the J
 
 `journey.popoutSetup(popupId, callback)`: Adds a callback for when the user clicks on a popup or popover menu item.
 
+`journey.showPopout(data-content-id)`: Opens a popout menu. the data-content-id is the attribute used on the popout menu entry on the index page. The JavaScript below open the li element.
+
+    <li data-content-id="notifications-content">
+    journey.showPopout('notifications-content');
+
 `journey.register(pageId, registrationCallbackObject)`: Adds a callback for when the page opens, closes, and refreshes. The object should have the following form:
 
     {
