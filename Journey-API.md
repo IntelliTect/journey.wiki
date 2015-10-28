@@ -49,6 +49,7 @@ The API has several classes and several methods to manage the pages within the J
 
 `journey.setHeights`: Adjusts heights of pages to fit in the SPA. Use this only if you modify the page sizing manually. This should be done automatically in most cases.
 
+`journey.updateAddressBar`: If set to true (default) the address bar with update with a URL that represents the current journey. This can be entered into a browser's address bar to load the same journey.
 
 
 
