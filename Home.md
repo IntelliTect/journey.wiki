@@ -2,6 +2,9 @@ Welcome to the Journey wiki!
 
 These pages should give you everything you need to know about leveraging MVC page to create a Single Page Application with the Journey Framework.
 
+## Demo
+See a demo here: https://github.com/IntelliTect/journey/wiki
+
 ## Summary
 The Journey framework provides a easy-to-use lightweight framework to build single page applications without the typical overhead. Developers can do this using typical MVC patterns. In the future if you decide to go another direction with your application, there are minimal pieces of framework specific code that need to be migrated. 
 
